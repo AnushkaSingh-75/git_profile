@@ -32,7 +32,7 @@ Connect With Me
 
 - 📧 Email: asanushka2615@gmail.com
 - 📸 Instagram: "@anusingh026" (https://instagram.com/anusingh026)
-- 💼 LinkedIn: "Anushka Singh" (https://www.linkedin.com/Anushka Singh)
+- 💼 LinkedIn: "Anushka Singh" (https://www.linkedin.com/in/anushka-singh-207355429)
 
 ---
 
